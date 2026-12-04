@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="mirai-grad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <linearGradient id="mirai-inner" x1="20" y1="16" x2="44" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#C7D2FE" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#070B16" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#mirai-grad)" stroke-opacity="0.35" stroke-width="1.5" />
+  <path d="M32 10L49 20V44L32 54L15 44V20L32 10Z" stroke="url(#mirai-grad)" stroke-width="2.5" stroke-linejoin="round" />
+  <path d="M32 18L42 32L32 46L22 32L32 18Z" fill="url(#mirai-grad)" fill-opacity="0.22" stroke="url(#mirai-inner)" stroke-width="2" stroke-linejoin="round" />
+  <circle cx="32" cy="32" r="3.5" fill="url(#mirai-inner)" />
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "MIR.AI",
+  "description": "MIR Artificial Intelligence — Your personal intelligent assistant for learning, writing, coding, translation, and creative problem-solving.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
